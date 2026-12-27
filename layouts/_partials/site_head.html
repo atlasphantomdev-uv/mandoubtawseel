@@ -50,7 +50,7 @@
     {{ $desc = $superuser_role }}
   {{ end }}
   <meta name="description" content="{{ $desc | plainify }}" />
-  {{ with .Params.keywords }}<meta name="keywords" content="{{ delimit . ", " }}" />{{ end }}
+  {{ with .Keywords }}<meta name="keywords" content="{{ delimit . ", " }}" />{{ end }}
 
   {{/* hreflang: every page emits itself + x-default; translated pages also emit
        their alternates. BCP-47 locales (ar-ae / en-us) match the sitemap override
